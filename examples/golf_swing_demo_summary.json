@@ -1,7 +1,7 @@
 {
   "schema_version": "golf-swing-demo-v1",
-  "source": "private-local-video",
-  "privacy_note": "Raw video is not committed. This file contains derived metrics only.",
+  "source": "examples/golf-swing-demo/golf.mp4",
+  "release_note": "This open-source demo includes the source clip plus derived pose and metric files.",
   "video": {
     "duration_s": 14.44,
     "fps": 25.0,
